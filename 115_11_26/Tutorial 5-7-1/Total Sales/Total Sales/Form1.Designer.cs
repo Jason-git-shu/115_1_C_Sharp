@@ -58,7 +58,7 @@
             // calculateButton
             // 
             this.calculateButton.Location = new System.Drawing.Point(20, 94);
-            this.calculateButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.calculateButton.Margin = new System.Windows.Forms.Padding(4);
             this.calculateButton.Name = "calculateButton";
             this.calculateButton.Size = new System.Drawing.Size(146, 71);
             this.calculateButton.TabIndex = 2;
@@ -69,7 +69,7 @@
             // exitButton
             // 
             this.exitButton.Location = new System.Drawing.Point(174, 94);
-            this.exitButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.exitButton.Margin = new System.Windows.Forms.Padding(4);
             this.exitButton.Name = "exitButton";
             this.exitButton.Size = new System.Drawing.Size(146, 71);
             this.exitButton.TabIndex = 3;
@@ -91,7 +91,7 @@
             this.Controls.Add(this.calculateButton);
             this.Controls.Add(this.totalLabel);
             this.Controls.Add(this.outputDescriptionLabel);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Form1";
             this.Text = "總銷售額";
             this.ResumeLayout(false);
