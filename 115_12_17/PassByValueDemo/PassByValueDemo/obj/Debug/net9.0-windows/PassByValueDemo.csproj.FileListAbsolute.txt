@@ -1,0 +1,17 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\bin\Debug\net9.0-windows\PassByValueDemo.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\bin\Debug\net9.0-windows\PassByValueDemo.deps.json
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\bin\Debug\net9.0-windows\PassByValueDemo.runtimeconfig.json
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\bin\Debug\net9.0-windows\PassByValueDemo.dll
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\bin\Debug\net9.0-windows\PassByValueDemo.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.AssemblyInfoInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.AssemblyInfo.cs
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.sourcelink.json
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.dll
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\refint\PassByValueDemo.dll
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\PassByValueDemo.genruntimeconfig.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\PassByValueDemo\PassByValueDemo\obj\Debug\net9.0-windows\ref\PassByValueDemo.dll

@@ -1,0 +1,104 @@
+﻿namespace PassByValueDemo
+{
+    partial class Form1
+    {
+        private System.Windows.Forms.Label labelOriginalValue;
+        private System.Windows.Forms.TextBox textBoxOriginalValue;
+        private System.Windows.Forms.Label labelModifiedValueTitle;
+        private System.Windows.Forms.Label labelModifiedValue;
+        private System.Windows.Forms.Button buttonStart;
+
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.labelOriginalValue = new System.Windows.Forms.Label();
+            this.textBoxOriginalValue = new System.Windows.Forms.TextBox();
+            this.labelModifiedValueTitle = new System.Windows.Forms.Label();
+            this.labelModifiedValue = new System.Windows.Forms.Label();
+            this.buttonStart = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // labelOriginalValue
+            // 
+            this.labelOriginalValue.AutoSize = true;
+            this.labelOriginalValue.Location = new System.Drawing.Point(80, 70);
+            this.labelOriginalValue.Name = "labelOriginalValue";
+            this.labelOriginalValue.Size = new System.Drawing.Size(72, 19);
+            this.labelOriginalValue.TabIndex = 0;
+            this.labelOriginalValue.Text = "原本的值：";
+            // 
+            // textBoxOriginalValue
+            // 
+            this.textBoxOriginalValue.Location = new System.Drawing.Point(190, 66);
+            this.textBoxOriginalValue.Name = "textBoxOriginalValue";
+            this.textBoxOriginalValue.Size = new System.Drawing.Size(300, 27);
+            this.textBoxOriginalValue.TabIndex = 1;
+            // 
+            // labelModifiedValueTitle
+            // 
+            this.labelModifiedValueTitle.AutoSize = true;
+            this.labelModifiedValueTitle.Location = new System.Drawing.Point(80, 125);
+            this.labelModifiedValueTitle.Name = "labelModifiedValueTitle";
+            this.labelModifiedValueTitle.Size = new System.Drawing.Size(102, 19);
+            this.labelModifiedValueTitle.TabIndex = 2;
+            this.labelModifiedValueTitle.Text = "修改過後的值：";
+            // 
+            // labelModifiedValue
+            // 
+            this.labelModifiedValue.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.labelModifiedValue.Location = new System.Drawing.Point(190, 121);
+            this.labelModifiedValue.Name = "labelModifiedValue";
+            this.labelModifiedValue.Size = new System.Drawing.Size(300, 27);
+            this.labelModifiedValue.TabIndex = 3;
+            this.labelModifiedValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // buttonStart
+            // 
+            this.buttonStart.Location = new System.Drawing.Point(190, 180);
+            this.buttonStart.Name = "buttonStart";
+            this.buttonStart.Size = new System.Drawing.Size(100, 35);
+            this.buttonStart.TabIndex = 4;
+            this.buttonStart.Text = "開始";
+            this.buttonStart.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(600, 280);
+            this.Controls.Add(this.buttonStart);
+            this.Controls.Add(this.labelModifiedValue);
+            this.Controls.Add(this.labelModifiedValueTitle);
+            this.Controls.Add(this.textBoxOriginalValue);
+            this.Controls.Add(this.labelOriginalValue);
+            this.Name = "Form1";
+            this.Text = "傳值示範";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+    }
+}
